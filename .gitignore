@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Kaggle/Jupyter internals
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Model weights (Rất nặng, không nên push lên Git)
+checkpoints/
+*.pt
+*.pth

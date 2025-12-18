@@ -1,0 +1,24 @@
+Starting training seq2seq on cuda...
+Starting training seq2seq on cuda...
+Epoch 1 | Loss: 6.0341 | Val ROUGE: 0.2730
+ >> Model saved (ROUGE: 0.2730)
+Epoch 2 | Loss: 5.3071 | Val ROUGE: 0.3228
+ >> Model saved (ROUGE: 0.3228)
+Epoch 3 | Loss: 4.8509 | Val ROUGE: 0.3303
+ >> Model saved (ROUGE: 0.3303)
+Epoch 4 | Loss: 4.5559 | Val ROUGE: 0.3342
+ >> Model saved (ROUGE: 0.3342)
+Epoch 5 | Loss: 4.3305 | Val ROUGE: 0.3352
+ >> Model saved (ROUGE: 0.3352)
+Epoch 6 | Loss: 4.1482 | Val ROUGE: 0.3333
+Epoch 7 | Loss: 3.9931 | Val ROUGE: 0.3345
+Epoch 8 | Loss: 3.8640 | Val ROUGE: 0.3403
+ >> Model saved (ROUGE: 0.3403)
+Epoch 9 | Loss: 3.7469 | Val ROUGE: 0.3417
+ >> Model saved (ROUGE: 0.3417)
+Epoch 10 | Loss: 3.6454 | Val ROUGE: 0.3359
+Epoch 11 | Loss: 3.5514 | Val ROUGE: 0.3348
+Epoch 12 | Loss: 3.4637 | Val ROUGE: 0.3386
+Epoch 13 | Loss: 3.3849 | Val ROUGE: 0.3374
+Epoch 14 | Loss: 3.3108 | Val ROUGE: 0.3371
+Early stopping triggered.

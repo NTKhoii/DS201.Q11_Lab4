@@ -1,0 +1,57 @@
+Starting training seq2seqluong on cuda...
+Epoch 1 | Loss: 6.3273 | Val ROUGE: 0.0000
+Epoch 2 | Loss: 6.2839 | Val ROUGE: 0.0000
+Epoch 3 | Loss: 6.2861 | Val ROUGE: 0.0000
+Epoch 4 | Loss: 6.2854 | Val ROUGE: 0.0000
+Epoch 5 | Loss: 6.2854 | Val ROUGE: 0.0000
+Early stopping triggered.
+Starting training seq2seqluong on cuda...
+Epoch 1 | Loss: 6.3257 | Val ROUGE: 0.0000
+Epoch 2 | Loss: 6.2844 | Val ROUGE: 0.0000
+Epoch 3 | Loss: 6.2851 | Val ROUGE: 0.0000
+Epoch 4 | Loss: 6.2847 | Val ROUGE: 0.0000
+Epoch 5 | Loss: 6.2843 | Val ROUGE: 0.0000
+Early stopping triggered.
+Starting training seq2seqluong on cuda...
+Starting training seq2seqluong on cuda...
+Starting training seq2seqluong on cuda...
+Epoch 1 | Loss: 6.3254 | Val ROUGE: 0.0000
+Epoch 2 | Loss: 6.2844 | Val ROUGE: 0.0000
+Epoch 3 | Loss: 6.2856 | Val ROUGE: 0.0000
+Epoch 4 | Loss: 6.2849 | Val ROUGE: 0.0000
+Epoch 5 | Loss: 6.2857 | Val ROUGE: 0.0000
+Early stopping triggered.
+--- Bắt đầu huấn luyện seq2seqluong trên cuda ---
+Epoch 01 | Train Loss: 6.3238 | Val Loss: 6.5472 | Val ROUGE-L: 0.0000
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 02 | Train Loss: 5.9067 | Val Loss: 5.8346 | Val ROUGE-L: 0.3047
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 03 | Train Loss: 5.1056 | Val Loss: 5.1425 | Val ROUGE-L: 0.3409
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 04 | Train Loss: 4.4165 | Val Loss: 4.6220 | Val ROUGE-L: 0.3577
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 05 | Train Loss: 3.8905 | Val Loss: 4.3134 | Val ROUGE-L: 0.3854
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 06 | Train Loss: 3.5012 | Val Loss: 4.0823 | Val ROUGE-L: 0.4146
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 07 | Train Loss: 3.2015 | Val Loss: 3.9625 | Val ROUGE-L: 0.4322
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 08 | Train Loss: 2.9637 | Val Loss: 3.8732 | Val ROUGE-L: 0.4482
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 09 | Train Loss: 2.7721 | Val Loss: 3.8069 | Val ROUGE-L: 0.4570
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 10 | Train Loss: 2.6078 | Val Loss: 3.7893 | Val ROUGE-L: 0.4640
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 11 | Train Loss: 2.4611 | Val Loss: 3.7635 | Val ROUGE-L: 0.4763
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 12 | Train Loss: 2.3347 | Val Loss: 3.7497 | Val ROUGE-L: 0.4758
+Epoch 13 | Train Loss: 2.2253 | Val Loss: 3.7665 | Val ROUGE-L: 0.4810
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 14 | Train Loss: 2.1226 | Val Loss: 3.7546 | Val ROUGE-L: 0.4895
+ [SAVE] Đã lưu model tốt nhất tại checkpoints/ex_3.pt
+Epoch 15 | Train Loss: 2.0290 | Val Loss: 3.7961 | Val ROUGE-L: 0.4848
+Epoch 16 | Train Loss: 1.9399 | Val Loss: 3.8090 | Val ROUGE-L: 0.4882
+Epoch 17 | Train Loss: 1.8608 | Val Loss: 3.8339 | Val ROUGE-L: 0.4866
+Epoch 18 | Train Loss: 1.7887 | Val Loss: 3.8410 | Val ROUGE-L: 0.4849
+Epoch 19 | Train Loss: 1.7155 | Val Loss: 3.8797 | Val ROUGE-L: 0.4869
+ [STOP] Dừng sớm tại epoch 19 do không cải thiện.

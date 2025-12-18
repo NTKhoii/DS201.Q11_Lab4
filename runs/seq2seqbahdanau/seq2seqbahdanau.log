@@ -1,0 +1,36 @@
+Starting training seq2seqbahdanau on cuda...
+Epoch 1 | Loss: 5.7102 | Val ROUGE: 0.2980
+ >> Model saved (ROUGE: 0.2980)
+Epoch 2 | Loss: 4.7831 | Val ROUGE: 0.3443
+ >> Model saved (ROUGE: 0.3443)
+Epoch 3 | Loss: 4.2053 | Val ROUGE: 0.3587
+ >> Model saved (ROUGE: 0.3587)
+Epoch 4 | Loss: 3.7540 | Val ROUGE: 0.3749
+ >> Model saved (ROUGE: 0.3749)
+Epoch 5 | Loss: 3.3839 | Val ROUGE: 0.3937
+ >> Model saved (ROUGE: 0.3937)
+Epoch 6 | Loss: 3.0761 | Val ROUGE: 0.4084
+ >> Model saved (ROUGE: 0.4084)
+Epoch 7 | Loss: 2.8165 | Val ROUGE: 0.4138
+ >> Model saved (ROUGE: 0.4138)
+Epoch 8 | Loss: 2.5951 | Val ROUGE: 0.4237
+ >> Model saved (ROUGE: 0.4237)
+Epoch 9 | Loss: 2.4061 | Val ROUGE: 0.4277
+ >> Model saved (ROUGE: 0.4277)
+Epoch 10 | Loss: 2.2478 | Val ROUGE: 0.4288
+ >> Model saved (ROUGE: 0.4288)
+Epoch 11 | Loss: 2.1075 | Val ROUGE: 0.4337
+ >> Model saved (ROUGE: 0.4337)
+Epoch 12 | Loss: 1.9748 | Val ROUGE: 0.4327
+Epoch 13 | Loss: 1.8570 | Val ROUGE: 0.4338
+ >> Model saved (ROUGE: 0.4338)
+Epoch 14 | Loss: 1.7572 | Val ROUGE: 0.4354
+ >> Model saved (ROUGE: 0.4354)
+Epoch 15 | Loss: 1.6648 | Val ROUGE: 0.4368
+ >> Model saved (ROUGE: 0.4368)
+Epoch 16 | Loss: 1.5810 | Val ROUGE: 0.4314
+Epoch 17 | Loss: 1.4944 | Val ROUGE: 0.4367
+Epoch 18 | Loss: 1.4274 | Val ROUGE: 0.4350
+Epoch 19 | Loss: 1.3660 | Val ROUGE: 0.4362
+Epoch 20 | Loss: 1.2983 | Val ROUGE: 0.4348
+Early stopping triggered.
